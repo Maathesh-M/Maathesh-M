@@ -16,8 +16,8 @@ I'm learning to design, deploy, and automate cloud infrastructure — hands-on, 
 
 ## About Me
 
-- 🎓 B.Tech Information Technology student (2023–2027)
-- 🎯 Working toward becoming a **Cloud / DevOps Engineer**, with internship readiness as my near-term goal
+- 🎓 B.Tech Information Technology student (2024–2028)
+- 🎯 Working toward becoming a **Cloud / DevOps Engineer**
 - 🛠️ Building practical skills through hands-on labs and deployed projects — Linux VMs, AWS, and CI/CD pipelines — rather than just collecting tutorials
 - 🌱 Currently deepening my knowledge of **AWS, Linux, Docker, and Terraform**, moving toward CI/CD and Kubernetes
 - 📓 I keep structured notes on everything I learn and try to turn each concept into something I actually build
@@ -28,7 +28,6 @@ I'm learning to design, deploy, and automate cloud infrastructure — hands-on, 
 
 **Programming**
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
 [![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
 
